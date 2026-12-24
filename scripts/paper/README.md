@@ -13,6 +13,7 @@ python scripts/paper/registered_family.py   [results-dir]
 python scripts/paper/h5_exact_k.py          [results-dir]
 python scripts/paper/aurc_baselines.py      [results-dir]
 python scripts/paper/violation_magnitude.py [results-dir]
+python scripts/paper/paired_intervals.py    [results-dir]
 python scripts/paper/label_coupling.py      [trace-dir]
 python scripts/paper/refscan_compare.py     <scan-dir-A> <scan-dir-B>
 ```
@@ -31,6 +32,7 @@ scipy.
 | `aurc_baselines.py` | Appendix F, risk-coverage area over the full curve and truncated at 73.7% | exploratory |
 | `violation_magnitude.py` | Section 6.1, the violation-magnitude check | exploratory |
 | `label_coupling.py` | Section 6.1, the correctness label recomputed from the reference chain | exploratory, traced run |
+| `paired_intervals.py` | not in the preprint (v1): the registered interval on the H4 contrast, paired intervals for the ROC areas of Appendix F, and violation magnitude controlling for violation count | H4 interval registered, computed late; the rest exploratory |
 | `refscan_compare.py` | Section 7, the two temperature scans | diagnostic |
 
 One reading note carries over from `scripts/panel/`: `len(trajectory)` counts prefixes
